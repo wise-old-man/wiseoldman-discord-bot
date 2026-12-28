@@ -221,14 +221,6 @@ export async function rollbackSnapshotMetricValues(
   });
 }
 
-export async function createAPIKey(application: string, developer: string): Promise<{ id: string }> {
-  return womClient.postRequest(`/api-keys`, {
-    application,
-    developer,
-    adminPassword: env.SHARED_ADMIN_PASSWORD
-  });
-}
-
 export async function revokeAPIKey(apiKey: string): Promise<{
   id: string;
   application: string;

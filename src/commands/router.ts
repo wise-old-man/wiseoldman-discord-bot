@@ -20,7 +20,6 @@ import HelpCommand from './instances/general/HelpCommand';
 import GroupRootCommand from './instances/group';
 import AddPlayerAnnotationCommand from './instances/moderation/AddPlayerAnnotationCommand';
 import ClearNameChangeHistoryCommand from './instances/moderation/ClearNameChangeHistoryCommand';
-import CreateAPIKeyCommand from './instances/moderation/CreateAPIKeyCommand';
 import DeleteCompetitionCommand from './instances/moderation/DeleteCompetitionCommand';
 import DeleteGroupCommand from './instances/moderation/DeleteGroupCommand';
 import DeleteAnnotationCommand from './instances/moderation/DeletePlayerAnnotationCommand';
@@ -72,7 +71,6 @@ export const COMMANDS: BaseCommand[] = [
   DeleteCompetitionCommand,
   RemoveFromGroupCommand,
   RemoveFromCompetitionCommand,
-  CreateAPIKeyCommand,
   DeleteAnnotationCommand,
   AddPlayerAnnotationCommand,
   RollbackPlayerSnapshotMetricValuesCommand,
