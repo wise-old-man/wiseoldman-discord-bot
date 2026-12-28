@@ -29,7 +29,6 @@ import RemoveFromCompetitionCommand from './instances/moderation/RemoveFromCompe
 import RemoveFromGroupCommand from './instances/moderation/RemoveFromGroupCommand';
 import ResetCompetitionCodeCommand from './instances/moderation/ResetCompetitionCodeCommand';
 import ResetGroupCodeCommand from './instances/moderation/ResetGroupCodeCommand';
-import RevokeAPIKeyCommand from './instances/moderation/RevokeAPIKeyCommand';
 import RollbackPlayerSnapshotMetricValuesCommand from './instances/moderation/RollbackPlayerSnapshotMetricValuesCommand';
 import ToggleCompetitionVisibilityCommand from './instances/moderation/ToggleCompetitionVisibilityCommand';
 import ToggleGroupVisibilityCommand from './instances/moderation/ToggleGroupVisibilityCommand';
@@ -74,7 +73,6 @@ export const COMMANDS: BaseCommand[] = [
   DeleteAnnotationCommand,
   AddPlayerAnnotationCommand,
   RollbackPlayerSnapshotMetricValuesCommand,
-  RevokeAPIKeyCommand,
   ToggleGroupVisibilityCommand,
   ToggleCompetitionVisibilityCommand
 ];

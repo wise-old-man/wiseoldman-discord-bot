@@ -221,17 +221,6 @@ export async function rollbackSnapshotMetricValues(
   });
 }
 
-export async function revokeAPIKey(apiKey: string): Promise<{
-  id: string;
-  application: string;
-  developer: string;
-  active: boolean;
-}> {
-  return womClient.putRequest(`/api-keys/${apiKey}/revoke`, {
-    adminPassword: env.SHARED_ADMIN_PASSWORD
-  });
-}
-
 export async function claimBenefits(
   discordId: string,
   username: string,
